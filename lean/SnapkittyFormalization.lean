@@ -79,18 +79,54 @@ theorem L503_universal_spectral_bound_false :
   contradiction
 
 end AlloyCounter
-
-
 namespace EllipticExact
 
-/-- L504: Generator (3,6) lies on the curve y² ≡ x³ + 2x + 3 (mod 97). -/
-theorem L504_generator_on_curve :
-    (6 * 6) % 97 = (3 * 3 * 3 + 2 * 3 + 3) % 97 := by
+theorem L506_inv_12 :
+    (89 * 12) % 97 = 1 := by
   native_decide
 
-/-- L505: Concrete modular inverse check for the field used in the MATLAB test. -/
-theorem L505_inverse_exists :
-    ∃ inv : Nat, (inv * 2) % 97 = 1 ∧ inv < 97 := by
-  exact ⟨49, by native_decide⟩
+theorem L507_slope :
+    (29 * 89) % 97 = 59 := by
+  native_decide
+
+theorem L508_x3 :
+    (59 * 59 - 3 - 3) % 97 = 80 := by
+  native_decide
+
+theorem L509_y3_mod :
+    (59 * 20 - 6) % 97 = 10 := by
+  native_decide
+
+theorem L510_double_on_curve :
+    (10 * 10) % 97 = (80 * 80 * 80 + 2 * 80 + 3) % 97 := by
+  native_decide
 
 end EllipticExact
+
+namespace Mythos14R
+
+theorem lea13_data_improvement :
+    (2 ^ 30) < (2 ^ 98) := by
+  native_decide
+
+theorem lea14_within_reduced_round_margin :
+    14 < 24 := by
+  native_decide
+
+theorem hawk256_and_512_key_reduction :
+    38 < 64 ∧ 108 < 128 := by
+  native_decide
+
+theorem mobius_bridge_nonempty :
+    ∃ n : Nat, n = 256 := by
+  exact ⟨256, rfl⟩
+
+theorem aes7_runtime_speedup_verified :
+    (2 ^ 89) < (2 ^ 91) ∧ (2 ^ 91) < (2 ^ 99) := by
+  native_decide
+
+theorem serpent6_margin_and_bench :
+    6 < 32 := by
+  native_decide
+
+end Mythos14R

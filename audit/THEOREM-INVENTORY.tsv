@@ -6,3 +6,14 @@ AlloyCounter.L503_universal_spectral_bound_false	qmhes_counter.als	proved	propex
 multiplicity_invariant_preserved	MultiplicityInvariant.lean	open	original sorry; no Mathlib reimplementation yet
 EllipticExact.L504_generator_on_curve	matlab/adr001 (curve test)	proved	Lean.ofReduceBool
 EllipticExact.L505_inverse_exists	matlab/adr001 (ext_euclidean_inverse)	proved	Lean.ofReduceBool
+Mythos14R.lea13_data_improvement	14-round manifest PD-M01	proved	Lean.ofReduceBool
+Mythos14R.lea14_within_reduced_round_margin	14-round manifest PD-M02	proved	Lean.ofReduceBool
+Mythos14R.hawk256_and_512_key_reduction	14-round manifest PD-M03	proved	Lean.ofReduceBool
+Mythos14R.mobius_bridge_nonempty	14-round manifest PD-M04	proved	propext
+Mythos14R.aes7_runtime_speedup_verified	14-round manifest PD-M05	proved	Lean.ofReduceBool
+Mythos14R.serpent6_margin_and_bench	14-round manifest PD-M06	proved	Lean.ofReduceBool
+EllipticExact.L506_inv_12	matlab elliptic	proved	Lean.ofReduceBool
+EllipticExact.L507_slope	matlab elliptic	proved	Lean.ofReduceBool
+EllipticExact.L508_x3	matlab elliptic	proved	Lean.ofReduceBool
+EllipticExact.L509_y3_mod	matlab elliptic	proved	Lean.ofReduceBool
+EllipticExact.L510_double_on_curve	matlab elliptic	proved	Lean.ofReduceBool

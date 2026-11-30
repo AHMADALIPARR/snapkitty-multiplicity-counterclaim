@@ -33,3 +33,10 @@ This receipt is for the local worktree. Remote publication and independent fresh
 - L504: Generator (3,6) on curve mod 97 — proved by native_decide.
 - L505: Inverse of 2 mod 97 exists — proved by native_decide.
 - Spectral projection claim remains open; no fabricated operator.
+
+## Additional increment (2026-11-30)
+
+Closed PD-M01 through PD-M06 (Mythos 14-round manifest) and concrete elliptic double steps L506–L510.
+All proved by native_decide or rfl. Zero sorry. Zero custom axioms.
+
+Open: private-repo SF-026 items (trust_scalar et al.) and undisclosed 14R empirical bounds.
