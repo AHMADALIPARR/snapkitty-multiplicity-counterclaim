@@ -4,3 +4,5 @@ SequenceValidation.L501_normative_aborts	sequence.py run_normative	proved	Lean.o
 AlloyCounter.L502_alloy_run_satisfiable	qmhes_counter.als run	proved	propext
 AlloyCounter.L503_universal_spectral_bound_false	qmhes_counter.als	proved	propext
 multiplicity_invariant_preserved	MultiplicityInvariant.lean	open	original sorry; no Mathlib reimplementation yet
+EllipticExact.L504_generator_on_curve	matlab/adr001 (curve test)	proved	Lean.ofReduceBool
+EllipticExact.L505_inverse_exists	matlab/adr001 (ext_euclidean_inverse)	proved	Lean.ofReduceBool

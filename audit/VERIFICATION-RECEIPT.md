@@ -28,3 +28,8 @@ No custom axioms. No sorry. No Admitted.
 
 ## Fresh-clone status
 This receipt is for the local worktree. Remote publication and independent fresh-clone verification remain to be performed by the repository owner.
+
+## Additional closure (this increment)
+- L504: Generator (3,6) on curve mod 97 — proved by native_decide.
+- L505: Inverse of 2 mod 97 exists — proved by native_decide.
+- Spectral projection claim remains open; no fabricated operator.

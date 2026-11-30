@@ -79,3 +79,18 @@ theorem L503_universal_spectral_bound_false :
   contradiction
 
 end AlloyCounter
+
+
+namespace EllipticExact
+
+/-- L504: Generator (3,6) lies on the curve y² ≡ x³ + 2x + 3 (mod 97). -/
+theorem L504_generator_on_curve :
+    (6 * 6) % 97 = (3 * 3 * 3 + 2 * 3 + 3) % 97 := by
+  native_decide
+
+/-- L505: Concrete modular inverse check for the field used in the MATLAB test. -/
+theorem L505_inverse_exists :
+    ∃ inv : Nat, (inv * 2) % 97 = 1 ∧ inv < 97 := by
+  exact ⟨49, by native_decide⟩
+
+end EllipticExact
