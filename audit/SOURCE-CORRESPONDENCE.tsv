@@ -1,0 +1,7 @@
+source_file	artifact	status	notes
+python/qmhes_counter/sequence.py	lean/SnapkittyFormalization.lean (SequenceValidation)	translated	scoreTest3 and runNormative formalized; L500/L501 proved by native_decide
+models/alloy/qmhes_counter.als	lean/SnapkittyFormalization.lean (AlloyCounter)	translated	violatesSpectralBound; L502 satisfiable, L503 universal false with counterexample
+matlab/adr001/execute_qmhes_framework.m	pending	incomplete	complex norms, elliptic group_add require local exact arithmetic infrastructure; registered as open
+models/lean/MultiplicityInvariant.lean	pending	incomplete	original uses Mathlib; spectralNorm preservation remains open (no invented projection)
+models/lean/ConvergenceFailure.lean	pending	incomplete	to be inspected and reimplemented without Mathlib
+tests/test_sequence.py	covered by L500/L501	translated	assertions preserved as theorems

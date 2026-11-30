@@ -1,0 +1,6 @@
+theorem	source	status	axioms
+SequenceValidation.L500_score_test3_canonical	sequence.py score_test3	proved	Lean.ofReduceBool
+SequenceValidation.L501_normative_aborts	sequence.py run_normative	proved	Lean.ofReduceBool
+AlloyCounter.L502_alloy_run_satisfiable	qmhes_counter.als run	proved	propext
+AlloyCounter.L503_universal_spectral_bound_false	qmhes_counter.als	proved	propext
+multiplicity_invariant_preserved	MultiplicityInvariant.lean	open	original sorry; no Mathlib reimplementation yet
